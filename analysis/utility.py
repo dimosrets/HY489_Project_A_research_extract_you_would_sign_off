@@ -2,6 +2,7 @@
 """WP1 · How far does each candidate release move the researchers' answer?
 
     python3 analysis/utility.py release/R-k5.csv release/R-k10.csv release/R-k5-l2.csv
+    python3 analysis/utility.py          # no arguments: every release/R-*.csv
 
 Runs the yardstick analysis (analysis/yardstick.py) on the original extract
 and on every release given, and writes one row per release to
@@ -28,7 +29,9 @@ The columns, in the units the researchers care about:
 from __future__ import annotations
 
 import csv
+import glob
 import os
+import re
 import sys
 
 import pandas as pd
@@ -83,7 +86,11 @@ def main():
         sys.exit("Run analysis/build_extract.py first.")
     base = analyse(pd.read_csv(base_path, dtype=str))
     rows = [row("original", base, base)]
-    for path in sys.argv[1:]:
+    # No arguments (e.g. the Run button in VS Code): take every release in release/.
+    paths = sys.argv[1:] or sorted(glob.glob(os.path.join(C.ROOT, "release", "R-*.csv")),
+                                   key=lambda p: [int(t) if t.isdigit() else t
+                                                  for t in re.split(r"(\d+)", os.path.basename(p)[:-4])])
+    for path in paths:
         rows.append(row(os.path.splitext(os.path.basename(path))[0], analyse(pd.read_csv(path, dtype=str)), base))
 
     with open(os.path.join(C.OUTPUTS, "utility_table.csv"), "w", newline="", encoding="utf-8") as fh:
@@ -95,8 +102,8 @@ def main():
     with open(os.path.join(C.OUTPUTS, "utility_table.md"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(md) + "\n")
     print("\n".join(md))
-    if len(sys.argv) == 1:
-        print("\n  (no releases given: only the original row. Pass release CSV files as arguments.)")
+    if not paths:
+        print("\n  (no releases found: only the original row. Run release/build_releases.py first.)")
 
 
 if __name__ == "__main__":

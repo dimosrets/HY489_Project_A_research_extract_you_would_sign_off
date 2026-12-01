@@ -40,7 +40,7 @@
 | `analysis/yardstick.py` | Η ανάλυση των ερευνητών, που τρέχει σε οποιοδήποτε αρχείο ή release (WP1) | ✅ |
 | `analysis/utility.py` | Πίνακας utility: πόσο μετακινεί κάθε release την απάντηση (WP1) | ✅ |
 | `requirements.txt` | Οι βιβλιοθήκες Python που χρειάζονται | ✅ |
-| `release/` | Οι υποψήφιες εκδόσεις και το log μετασχηματισμών κάθε μίας (WP2) | ⏳ |
+| `release/` | Οι υποψήφιες εκδόσεις και το log μετασχηματισμών κάθε μίας (WP2) | ✅ |
 | `attacks/` | Εξωτερικό μητρώο, επιθέσεις, output rule και cumulative release register (WP3) | ⏳ |
 | `outputs/` | Όλοι οι πίνακες και τα γραφήματα του report | ⏳ |
 | `REPORT.md` | Η τελική αναφορά, με την απόφαση και το πακέτο R1–R4 | ⏳ |
@@ -73,7 +73,18 @@ python request/score_request.py      # → outputs/request_score.md
 python analysis/utility.py release/<αρχεία>.csv   # → outputs/utility_table.md / .csv
 ```
 
-*Τα βήματα για το WP2 και το WP3 θα προστεθούν.*
+**4. WP2:**
+
+```
+python release/build_releases.py     # → release/R-*.csv, release/logs/, release/custodian/, outputs/wp2_*.md
+python analysis/utility.py release/R-k5.csv release/R-k10.csv release/R-k5-l2.csv release/R-k5-town.csv
+```
+
+Λεπτομέρειες στο `release/README.md`.
+
+**Όλα μαζί:** `python run_all.py` τρέχει όλα τα παραπάνω με τη σειρά, χωρίς ορίσματα (δουλεύει και με το κουμπί Run του VS Code). Το `analysis/utility.py` χωρίς ορίσματα παίρνει μόνο του όλα τα `release/R-*.csv`.
+
+*Τα βήματα για το WP3 θα προστεθούν.*
 
 ## Προθεσμίες
 

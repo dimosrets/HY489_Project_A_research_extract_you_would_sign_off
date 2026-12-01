@@ -1,2 +1,6 @@
 release,rows,rows_lost_pct,overall_pct,diff_pp,d_diff_pp,or,or_ci,or_change_pct,same_conclusion,cells_comparable,cell_mae_pp
 original,188,0.0,35.1,-5.7,0.0,0.72,0.37-1.40,0.0,yes,16/16,0.0
+R-k5,188,0.0,35.1,-5.7,0.0,0.72,0.37-1.40,-0.0,yes,16/16,0.0
+R-k5-l2,177,5.9,37.3,-13.3,-7.6,0.62,0.31-1.23,-13.3,yes,15/16,0.0
+R-k5-town,172,8.5,36.0,-2.6,3.1,0.81,0.40-1.62,12.9,yes,0/16,
+R-k10,188,0.0,35.1,-5.7,0.0,0.73,0.37-1.41,1.7,yes,0/16,

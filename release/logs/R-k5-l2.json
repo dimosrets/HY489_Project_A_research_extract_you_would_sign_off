@@ -1,0 +1,71 @@
+{
+  "name": "R-k5-l2",
+  "settings": {
+    "k": 5,
+    "l": 2,
+    "max_suppress": 0.1,
+    "force": {},
+    "why": "k = 5 and no class where everybody has the same outcome"
+  },
+  "levels": {
+    "age": "analysis bands",
+    "sex": "F/M",
+    "town": "town group"
+  },
+  "level_numbers": {
+    "age": 3,
+    "sex": 0,
+    "town": 2
+  },
+  "columns": [
+    "age_band",
+    "sex",
+    "town_group",
+    "controlled"
+  ],
+  "rows_in": 188,
+  "rows_released": 177,
+  "rows_suppressed": 11,
+  "suppressed_classes": [
+    {
+      "class": [
+        "60-79",
+        "F",
+        "large"
+      ],
+      "size": 11,
+      "reason": "l"
+    }
+  ],
+  "cost": 3.46,
+  "risk_generalised_before_suppression": {
+    "rows": 188,
+    "classes": 16,
+    "min_k": 5,
+    "unique": 0,
+    "below_5": 0,
+    "below_10": 31,
+    "max_risk": 0.2,
+    "avg_risk": 0.085,
+    "min_l": 1,
+    "homog_classes": 1,
+    "homog_rows": 11,
+    "max_t": 0.506,
+    "pop_below_5": 0
+  },
+  "risk_released": {
+    "rows": 177,
+    "classes": 15,
+    "min_k": 5,
+    "unique": 0,
+    "below_5": 0,
+    "below_10": 31,
+    "max_risk": 0.2,
+    "avg_risk": 0.085,
+    "min_l": 2,
+    "homog_classes": 0,
+    "homog_rows": 0,
+    "max_t": 0.484,
+    "pop_below_5": 0
+  }
+}
