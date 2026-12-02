@@ -1,0 +1,6 @@
+version,rows,suppressed,min_k,named_correct,expected_correct_pct,membership_max,neighbour_certain,insider_certain,passes_rule,leaks_with,diff_pp,d_diff_pp,or,or_ci,cells_comparable,same_conclusion
+extract (no protection),188,0,1,54,61.6,1.0,134,166,"no (M1, M2)",n/a,-5.7,0.0,0.72,0.37-1.40,16,yes
+R-k5,188,0,5,0,7.5,0.269,10,11,no (M2),"R-k5-l2 (11), R-k5-town (16)",-5.7,0.0,0.72,0.37-1.40,16,yes
+R-k5-l2,177,11,5,0,7.6,0.25,0,0,yes,"R-k5 (11), R-k5-town (27), R-k10 (11)",-13.3,-7.6,0.62,0.31-1.23,15,yes
+R-k5-town,172,16,6,0,9.7,0.312,19,19,no (M2),"R-k5 (16), R-k5-l2 (27), R-k10 (16)",-2.6,3.1,0.81,0.40-1.62,0,yes
+R-k10,188,0,11,0,4.0,0.269,0,0,yes,"R-k5-l2 (11), R-k5-town (16)",-5.7,0.0,0.73,0.37-1.41,0,yes

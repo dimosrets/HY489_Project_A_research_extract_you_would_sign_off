@@ -1,0 +1,69 @@
+[
+  {
+    "version": "extract (no protection)",
+    "targets": 188,
+    "certain": 134,
+    "conf_ge90": 134,
+    "certain_values": {
+      "uncontrolled": 92,
+      "controlled": 42
+    },
+    "insider_certain": 166,
+    "homogeneous_classes": "154 classes",
+    "certain_pct": 71.3,
+    "correct_guess_pct": 88.8,
+    "baseline_pct": 64.9
+  },
+  {
+    "version": "R-k5",
+    "targets": 188,
+    "certain": 10,
+    "conf_ge90": 13,
+    "certain_values": {
+      "uncontrolled": 10
+    },
+    "insider_certain": 11,
+    "homogeneous_classes": "60-79 / F / large: 11 of 11 uncontrolled",
+    "certain_pct": 5.3,
+    "correct_guess_pct": 70.2,
+    "baseline_pct": 64.9
+  },
+  {
+    "version": "R-k5-l2",
+    "targets": 177,
+    "certain": 0,
+    "conf_ge90": 0,
+    "certain_values": {},
+    "insider_certain": 0,
+    "homogeneous_classes": "",
+    "certain_pct": 0.0,
+    "correct_guess_pct": 68.4,
+    "baseline_pct": 62.7
+  },
+  {
+    "version": "R-k5-town",
+    "targets": 172,
+    "certain": 19,
+    "conf_ge90": 19,
+    "certain_values": {
+      "uncontrolled": 19
+    },
+    "insider_certain": 19,
+    "homogeneous_classes": "60+ / F / Agios Nikolaos: 9 of 9 uncontrolled; 60+ / F / Chania: 10 of 10 uncontrolled",
+    "certain_pct": 11.0,
+    "correct_guess_pct": 71.5,
+    "baseline_pct": 64.0
+  },
+  {
+    "version": "R-k10",
+    "targets": 188,
+    "certain": 0,
+    "conf_ge90": 17,
+    "certain_values": {},
+    "insider_certain": 0,
+    "homogeneous_classes": "",
+    "certain_pct": 0.0,
+    "correct_guess_pct": 68.6,
+    "baseline_pct": 64.9
+  }
+]

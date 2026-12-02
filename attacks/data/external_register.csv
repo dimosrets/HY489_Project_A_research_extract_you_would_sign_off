@@ -1,0 +1,662 @@
+reg_id,name,sex,birth_year,town
+V0001,Panagiotis Daskalaki,M,1997,Ierapetra
+V0002,Vasilios Samaras,M,1990,Sitia
+V0003,Michail Papadiki,M,1960,
+V0004,Vasiqios Antoniou,M,1945,Heraklion
+V0005,Christos Makris,M,1966,Sitia
+V0006,Eleni Antoniou,F,2002,Sitia
+V0007,Stavros Vlachos,M,1971,Chania
+V0008,Emmanouil Manolakis,M,1996,Rethymno
+V0009,Michail Vlachos,M,1994,Sitia
+V0010,Vasiliki Sfakianakis,F,1961,Sitia
+V0011,Stavros Petrakis,M,1935,Ierapetra
+V0012,Vasiliki Georgiou,F,1969,Agios Nikolaos
+V0013,Panagiotis Papadaki,M,1973,Rethymno
+V0014,Emmanouil Stefanidis,M,1990,Sitia
+V0015,Anna Samaras,F,1997,Rethymno
+V0016,Angeliki Zervas,F,1977,Sitia
+V0017,Despina Makris,F,1932,Ierapetra
+V0018,Angeliki Daskalaki,F,1997,Agios Nikolaos
+V0019,Michail Fragkaki,M,1949,Sitia
+V0020,Emmanouil Vlachos,M,2007,Heraklion
+V0021,Anna Nikolaou,F,1974,Heraklion
+V0022,Ioanna Stefanidis,F,1981,Agios Nikolaos
+V0023,Despina Petrakis,F,1962,
+V0024,Panagiotis Fragkaki,M,1984,Chania
+V0025,Vasilios Georgiou,M,1952,Sitia
+V0026,Stavros Makris,M,1959,Sitia
+V0027,Georgios Sfakianakis,M,2006,Ierapetra
+V0028,Katerina Markakis,F,1941,Ierapetra
+V0029,Despina Petrakis,F,1990,Ierapetra
+V0030,Ioanna Makris,F,1968,Heraklion
+V0031,Georgios Stefanidis,M,2003,Chania
+V0032,Angeliki Fragkaki,F,1977,Chania
+V0033,Katerina Petrakis,F,1943,Agios Nikolaos
+V0034,Georgios Kalogeraki,M,2000,
+V0035,Christos Vlachos,M,1974,Heraklion
+V0036,Konstantinos Nikolaou,M,1940,Heraklion
+V0037,Christos Fragkaki,M,1953,Heraklion
+V0038,Dimitra Tsakiris,F,1948,Ierapetra
+V0039,Christos Kalogeraki,M,2000,Rethymno
+V0040,Dimitrios Markakis,M,1968,Ierapetra
+V0041,Dimitra Antoniou,F,2000,Sitia
+V0042,Emmanouil Fragkaki,M,1987,Rethymno
+V0043,Dimitrios Kalogeraki,M,1952,Ierapetra
+V0044,Georgios Vasileiou,M,1955,Rethymno
+V0045,Christos Fragkaki,M,1997,Rethymno
+V0046,Christina Sfakianakis,F,1966,Heraklion
+V0047,Dimitrios Zervas,M,1932,Sitia
+V0048,Konstantinos Markakis,M,1980,Agios Nikolaos
+V0049,Christos Markakis,M,1932,Sitia
+V0050,Georgios Tsakiris,M,2002,Chania
+V0051,Vasiliki Stefanidis,F,1970,Agios Nikolaos
+V0052,Katerina Samaras,F,1968,Heraklion
+V0053,Despina Zervas,F,1975,Rethymno
+V0054,Georgios Fragkaki,M,2006,Chania
+V0055,Anna Sfakianakis,F,1989,Heraklion
+V0056,Emmanouil Makris,M,1967,Rethymno
+V0057,Ioanna Christodoulou,F,1995,Ierapetra
+V0058,Christos Petrakis,M,1932,Heraklion
+V0059,Eleni Makris,F,1976,Sitia
+V0060,Christina Manolakis,F,1932,Sitia
+V0061,Niaolaos Zervas,M,1973,Heraklion
+V0062,Vasiliki Daskalaki,F,1949,Agios Nikolaos
+V0063,Dimitra Tsakiris,F,1956,Heraklion
+V0064,Georgios Samaras,M,1966,Chania
+V0065,Stavros Tsakiris,M,1999,Chania
+V0066,Eleni Kalogeraki,F,2001,
+V0067,Eleni Nikolaou,F,1997,Ierapetra
+V0068,Christina Nikolaou,F,1945,Rethymno
+V0069,Nikolaos Daskalaki,M,1961,Agios Nikolaos
+V0070,Stavros Stefanidis,M,1957,Heraklion
+V0071,Panagiotis Vasileiou,M,1962,Ierapetra
+V0072,Vasilios Dimitriou,M,1981,Chania
+V0073,Despina Papadaki,F,1939,Heraklion
+V0074,Emmanouil Christodoulou,M,1970,Heraklion
+V0075,Vasiliki Daskalaki,F,1947,Rethymno
+V0076,Vasiliki Vasileiou,F,1988,Chania
+V0077,Vasilios Samaras,M,2005,Heraklion
+V0078,Panagiotis Vlachos,M,1940,Agios Nikolaos
+V0079,Michail Kalogeraki,M,1945,Agios Nikolaos
+V0080,Andreas Zervas,M,1969,Sitia
+V0081,Anna Zervas,F,1944,Heraklion
+V0082,Panagiotis Daskalaki,M,1942,Rethymno
+V0083,Emmanouil Vlachos,M,1953,Rethymno
+V0084,Dimitra Zervas,F,1988,Agios Nikolaos
+V0085,Vasiliki Daskalaki,F,1993,Chania
+V0086,Dimitra Vlachos,F,1943,Sitia
+V0087,Vasilios Daskalaki,M,1989,Chania
+V0088,Konstantinos Vasileiou,M,1961,Rethymno
+V0089,Ioanna Antoniou,F,1980,Ierapetra
+V0090,Vasiliki Markakis,F,1997,Heraklion
+V0091,Emmanouil Daskalaki,M,1963,Chania
+V0092,Miyhail Christodoulou,M,1990,Chania
+V0093,Dimitra Petrakis,F,1964,Sitia
+V0094,Emmanouil Kalogeraki,M,1991,Chania
+V0095,Nikolaos Daskalaki,M,1940,Agios Nikolaos
+V0096,Emmanouil Vlachos,M,1931,Agios Nikolaos
+V0097,Dimitra Makris,F,1932,Ierapetra
+V0098,Georgios Christodoulou,M,1965,Agios Nikolaos
+V0099,Angeliki Daskalaki,F,1961,Chania
+V0100,Vasilios Makris,M,1938,Rethymno
+V0101,Georgia Manolakis,F,2002,Rethymno
+V0102,Angeliki Christodoulou,F,1934,Chania
+V0103,Panagiotis Georgiou,M,1969,Chania
+V0104,Konstantinos Georgiou,M,1947,Chania
+V0105,Andreas Antoniou,M,1973,Rethymno
+V0106,Dimitra Daskalaki,F,1954,Heraklion
+V0107,Georgios Christodouqou,M,1962,Rethymno
+V0108,Emmanouil Markakis,M,1998,Rethymno
+V0109,Andreas Nikolaou,M,1958,Ierapetra
+V0110,Georgios Fragkaki,M,1968,Agios Nikolaos
+V0111,Dimitrios Tsakiris,M,1973,Sitia
+V0112,Stavros Vasileiou,M,1945,Rethymno
+V0113,Anna Nikolaou,F,1938,Agios Nikolaos
+V0114,Dimitra Papadaki,F,1952,Ierapetra
+V0115,Georgios Antoniou,M,1988,Agios Nikolaos
+V0116,Ioannis Vasileiou,M,1940,Ierapetra
+V0117,Dimitra Papadaki,F,1941,Chania
+V0118,Georgia Manolakis,F,1945,Ierapetra
+V0119,Stavros Tsakiris,M,1958,Heraklion
+V0120,Anna Nikolaou,F,2003,Sitia
+V0121,Christos Vlachos,M,1998,Agios Nikolaos
+V0122,Konstantinos Vasileiou,M,1990,Sitia
+V0123,Katerina Manolakis,F,1967,Ierapetra
+V0124,Sofia Tsakiris,F,1971,Heraklion
+V0125,Angeliki Georgiou,F,1962,Heraklion
+V0126,Nikolaos Samaras,M,1984,Agios Nikolaos
+V0127,Sofia Daskalaki,F,1968,Heraklion
+V0128,Ioanna Georgiou,F,1940,Agios Nikolaos
+V0129,Panagiotis Geyrgiou,M,1956,Heraklion
+V0130,Despina Fragkaki,F,1931,Sitia
+V0131,Angeliki Daskalaki,F,1936,
+V0132,Ioanna Nikolaou,F,1987,Chania
+V0133,Angeliki Vasileiou,F,1931,Rethymno
+V0134,Nikolaos Zervas,M,1989,Rethymno
+V0135,Sofia Tsakiris,F,1938,Chania
+V0136,Nikolaos Vlachos,M,1959,Sitia
+V0137,Michail Dimitriou,M,1939,Chania
+V0138,Ioannis Antoniou,M,1950,Heraklion
+V0139,Georgia Nikolaou,F,2004,Rethymno
+V0140,Ioannis Kalogeraki,M,1962,Ierapetra
+V0141,Dimitra Daskalaki,F,1987,Ierapetra
+V0142,Ioanna Manolakis,F,2002,Chania
+V0143,Vasilios Stefanidis,M,1999,Chania
+V0144,Dimitrios Antoniou,M,1988,Rethymno
+V0145,Eleni Vlachos,F,1961,Chania
+V0146,Katerina Fragkaki,F,1969,Agios Nikolaos
+V0147,Katerina Christodoulou,F,2001,Sitia
+V0148,Dimitra Samaras,F,1988,Heraklion
+V0149,Eleni Petrakis,F,2005,Ierapetra
+V0150,Vasiliki Petrakis,F,2006,Sitia
+V0151,Sofia Tsakiris,F,1967,Heraklion
+V0152,Maria Kalogeraki,F,1982,Agios Nikolaos
+V0153,Andreas Dimitriou,M,1936,Chania
+V0154,Vasilios Kalogeraki,M,1977,Heraklion
+V0155,Christina Kalogeraki,F,1983,Ierapetra
+V0156,Georgioo Samaras,M,1950,Ierapetra
+V0157,Chxistina Papadaki,F,1973,Sitia
+V0158,Sofia Stefanidis,F,1952,Rethymno
+V0159,Despina Petrakis,F,2002,Chania
+V0160,Dimitra Manolakis,F,1971,Agios Nikolaos
+V0161,Ioanna Antoniou,F,1950,Sitia
+V0162,Ioanna Georgiou,F,1971,Rethymno
+V0163,Maria Daskalaki,F,1979,Rethymno
+V0164,Vasiliki Dimitriou,F,1975,Sitia
+V0165,Dimitra Tsakiris,F,1995,Ierapetra
+V0166,Georgia Nikolaou,F,1975,Heraklion
+V0167,Christina Papadaki,F,1970,Chania
+V0168,Maria Fragkaki,F,1937,Agios Nikolaos
+V0169,Christina Stefanidis,F,1977,Chania
+V0170,Despina Zervas,F,1949,Ierapetra
+V0171,Christoq Zervas,M,1954,Agios Nikolaos
+V0172,Michail Fragkaki,M,1997,Chania
+V0173,Konstantinos Nikolaou,M,2001,Agios Nikolaos
+V0174,Angelikl Sfakianakis,F,1958,Chania
+V0175,Christina Antoniou,F,1985,Sitia
+V0176,Despena Samaras,F,1972,Chania
+V0177,Andreas Manolakis,M,1954,Agios Nikolaos
+V0178,Panagiotis Dimitriou,M,1946,Sitia
+V0179,Despina Antoniou,F,1945,Ierapetra
+V0180,Georgia Makris,F,1990,Rethymno
+V0181,Stavros Vlachos,M,1961,Rethymno
+V0182,Nikolaos Sfakianakis,M,1943,Chania
+V0183,Ioannis Tsakiris,M,1991,Chania
+V0184,Georgia Dimitriou,F,1944,Agios Nikolaos
+V0185,Christos Kalogeraki,M,1992,Ierapetra
+V0186,Emmanouil Fragkaki,M,1987,Sitia
+V0187,Konsgantinos Papadaki,M,1944,Chania
+V0188,Christina Tsakiris,F,1949,Agios Nikolaos
+V0189,Dimitra Sfakianakis,F,1990,Chania
+V0190,Angeliki Christodoulou,F,1979,Heraklion
+V0191,Georgios Kalogeraki,M,1939,
+V0192,Michail Stefanidis,M,1977,Agios Nikolaos
+V0193,Ioanna Sfakianakis,F,1989,Rethymno
+V0194,Georgios Vasileiou,M,2006,Chania
+V0195,Vasiliki Daskacaki,F,1971,Sitia
+V0196,Stavros Nikolaou,M,1993,Ierapetra
+V0197,Georgios Zervas,M,1955,Heraklion
+V0198,Ioannis Markakis,M,1947,Rethymno
+V0199,Andreas Georgiou,M,1967,Chania
+V0200,Gtorgia Antoniou,F,1936,Rethymno
+V0201,Eleni Samaras,F,1999,Agios Nikolaos
+V0202,Stavros Kalogeraki,M,1938,Ierapetra
+V0203,Sofia Tsakiris,F,1995,Heraklion
+V0204,Michail Makris,M,1950,Heraklion
+V0205,Ioannis Vlachos,M,1971,Sitia
+V0206,Georgios Manolakis,M,1966,Chania
+V0207,Angeliki Markakis,F,1973,Agios Nikolaos
+V0208,Ioanna Papadaki,F,1986,
+V0209,Despina Manolakis,F,1950,Sitia
+V0210,Angeliki Fragkafi,F,1968,Ierapetra
+V0211,Panagiotis Vasileiou,M,1979,Heraklion
+V0212,Nikolaos Kalogeraki,M,1952,Ierapetra
+V0213,Ioannis Stefanidis,M,1938,Chania
+V0214,Konstantinos Zervas,M,1997,Chania
+V0215,Nikolaos Zervas,M,1934,Ierapetra
+V0216,Nikolaos Papadaki,M,1951,Sitia
+V0217,Despina Tsakiris,F,1957,Sitia
+V0218,Christina Christodoulou,F,1983,Chania
+V0219,Katerina Papadabi,F,2001,Agios Nikolaos
+V0220,Eleni Christodoulou,F,1963,Rethymno
+V0221,Nikolaos Papadaki,M,1956,Rethymno
+V0222,Nikolaos Sfakianakis,M,1991,Heraklion
+V0223,Andreas Sfakianakis,M,1999,Chania
+V0224,Ioannis Manolakis,M,1970,Agios Nikolaos
+V0225,Ioannis Nikolaox,M,2000,Rethymno
+V0226,Angeliki Zervas,F,1938,Sitia
+V0227,Vasiliki Tsakiris,F,1947,Heraklion
+V0228,Nikolaos Daskalaki,M,1991,Chania
+V0229,Despina Sfakianakis,F,1986,Agios Nikolaos
+V0230,Georgia Daskalaki,F,1936,Chania
+V0231,Angeliki Fragkaki,F,1994,
+V0232,Dimitrios Nikolaou,M,1981,Chania
+V0233,Michail Samaras,M,1974,Agios Nikolaos
+V0234,Panagiotis Samaras,M,1993,Heraklion
+V0235,Michail Papadaki,M,2002,Sitia
+V0236,Katerina Zervas,F,1984,Rethymno
+V0237,Dimitrios Zervas,M,1953,Ierapetra
+V0238,Eleni Samaras,F,1946,Heraklion
+V0239,Vasilios Vlachos,M,1997,Chania
+V0240,Anna Samaras,F,1995,Heraklion
+V0241,Konstantinos Daskalaki,M,1965,Heraklion
+V0242,Emmanouil Nikolaou,M,1952,Heraklion
+V0243,Stavros Georgiou,M,1936,Chania
+V0244,Sofia Vasileiou,F,1973,Chania
+V0245,Georgia Antoniou,F,1975,Heraklion
+V0246,Eleni Stefanidis,F,1940,Ierapetra
+V0247,Emmanouil Papadaki,M,1947,Agios Nikolaos
+V0248,Emmanouil Samaras,M,1961,Rethymno
+V0249,Michail Myrkakis,M,1979,Sitia
+V0250,Vasilios Petrakis,M,1960,Agios Nikolaos
+V0251,Stavros Fragkaki,M,1999,Sitia
+V0252,Ioannis Georgiou,M,1969,Heraklion
+V0253,Nikolaos Fragkaki,M,1968,Rethymno
+V0254,Ioannis Markakis,M,1972,Rethymno
+V0255,Georgia Samiras,F,1968,Ierapetra
+V0256,Stavros Nikolaou,M,1998,Heraklion
+V0257,Konstantinos Sfakianakis,M,2005,Ierapetra
+V0258,Emmanouil Petrakis,M,1947,Heraklion
+V0259,Panagiotis Samaras,M,1995,Sitia
+V0260,Ioannis Tsakiris,M,1986,Rethymno
+V0261,Dimitra Markakis,F,1992,Rethymno
+V0262,Panagiotis Vasileiou,M,1957,Agios Nikolaos
+V0263,Georgia Vasileiou,F,1935,Rethymno
+V0264,Christina Antoniou,F,2005,Agios Nikolaos
+V0265,Nikolaos Christodoulou,M,1973,Chania
+V0266,Georgia Fragkaki,F,1944,Sitia
+V0267,Dimitra Georgiou,F,1999,Heraklion
+V0268,Ioannis Georgiou,M,1965,Rethymno
+V0269,Ioannis Vasileiou,M,1949,Sitia
+V0270,Georgios Tsakiris,M,1985,Sitia
+V0271,Katerina Fragkaki,F,1990,Rethymno
+V0272,Christos Makris,M,1963,Ierapetra
+V0273,Anna Dimitriou,F,1935,Chania
+V0274,uleni Stefanidis,F,1960,Sitia
+V0275,Georgia Zervas,F,1937,Sitia
+V0276,Eleni Petrakis,F,1973,Ierapetra
+V0277,Vasilios Daskalaki,M,1931,Chania
+V0278,Andreas Georgiou,M,1981,Agios Nikolaos
+V0279,Georgios Makris,M,1977,Chania
+V0280,Emmanouil Fragkaki,M,1970,Heraklion
+V0281,Sofia Manolakis,F,1939,Ierapetra
+V0282,Vasiliki Nikolaou,F,1996,Sitia
+V0283,Georgios Petrakis,M,1972,Ierapetra
+V0284,Vasilios Samaras,M,1976,Ierapetra
+V0285,Eleni Vasileiou,F,1985,Rethymno
+V0286,Despina Dimitriou,F,1965,Agios Nikolaos
+V0287,Nikolaos Sfakianakis,M,1987,Heraklion
+V0288,Panagiotis Georgiou,M,1941,
+V0289,Anna Makris,F,1948,Ierapetra
+V0290,Panagiotis Papadaki,M,1981,Rethymno
+V0291,Swavros Samaras,M,1946,Agios Nikolaos
+V0292,Andreas Sfakianakis,M,1993,
+V0293,Maria Fragkaki,F,2000,Heraklion
+V0294,Annn Makris,F,2001,Agios Nikolaos
+V0295,Christina Sfakianakis,F,1978,
+V0296,Stavros Petrakis,M,1940,Heraklion
+V0297,Vasiliki Vlachos,F,2003,Agios Nikolaos
+V0298,Maria Makris,F,1956,Ierapetra
+V0299,Despina Petrakis,F,1942,Heraklion
+V0300,Despina Sfakianakis,F,1988,Sitia
+V0301,Nikolaos Vlachos,M,1932,Rethymno
+V0302,Vasiliki Sfakianakis,F,1993,Sitia
+V0303,Nikolaos Nikolaou,M,1997,Rethymno
+V0304,Christina Stefanidis,F,1990,Chania
+V0305,Georgia Nikolaou,F,1936,Agios Nikolaos
+V0306,Ioannis Makris,M,1966,Sitia
+V0307,Maria Zervas,F,1957,Heraklion
+V0308,Vasiliki Fragkaki,F,1984,Chania
+V0309,Despina Fragkaki,F,1989,Ierapetra
+V0310,Nikolaos Tsakiris,M,1957,Chania
+V0311,Eleni Georgiou,F,1964,Chania
+V0312,Sofia Daskalaki,F,2001,Heraklion
+V0313,Konstantinos Vlachos,M,1971,Sitia
+V0314,Dimitra Christodoulou,F,1981,
+V0315,Sofia Vlachos,F,2001,Rethymno
+V0316,Dimitrios Sfakianakis,M,1972,Agios Nikolaos
+V0317,Georgios Georgiou,M,1943,Agios Nikolaos
+V0318,Ioanna Samaras,F,1937,Rethymno
+V0319,Ioanna Makris,F,1987,Ierapetra
+V0320,Despina Sfakianakis,F,1942,Ierapetra
+V0321,Katerina Kalogeraki,F,1989,Chania
+V0322,Georgios Kalogeraki,M,1951,Heraklion
+V0323,Georgios Fragkaki,M,1958,Rethymno
+V0324,Katerina Fragkaki,F,1953,
+V0325,Eleni Manolakis,F,1959,Chania
+V0326,Anna Zervas,F,1960,
+V0327,Christina Stefanidis,F,1945,Heraklion
+V0328,Georgios Manolakis,M,1982,Chania
+V0329,Christina Georgiou,F,1942,Ierapetra
+V0330,Despina Makris,F,1930,Agios Nikolaos
+V0331,Eleni Makris,F,1930,Heraklion
+V0332,Katerina Papadaki,F,1971,Ierapetra
+V0333,Andreas Markakis,M,1932,Heraklion
+V0334,Vasiliki Sfakianakis,F,1939,Chania
+V0335,Stavros Vlachos,M,1979,Ierapetra
+V0336,Panagiotis Georgiou,M,1932,Rethymno
+V0337,Georgia Kalogeraki,F,1958,Sitia
+V0338,Georgios Papadaki,M,1959,Ierapetra
+V0339,Dimstra Sfakianakis,F,1937,Chania
+V0340,Stavros Daskalaki,M,1936,Agios Nikolaos
+V0341,Sofia Stefanidis,F,1943,Agios Nikolaos
+V0342,Christina Daskalaki,F,1993,Agios Nikolaos
+V0343,Dimitra Daskalaki,F,1961,Rethymno
+V0344,Panagiotis Stefanidis,M,1975,Chania
+V0345,Katerina Antoniou,F,2005,Sitia
+V0346,Vasiliki Vlachos,F,1938,Chania
+V0347,Ioannis Sfakianakis,M,1989,Sitia
+V0348,Konstantinos Dimitriou,M,1949,Chania
+V0349,Angeliki Fragkaki,F,1946,Rethymno
+V0350,Despina Nikolaou,F,1938,Sitia
+V0351,Andreas Antoniou,M,1944,Heraklion
+V0352,Katerina Samaras,F,2002,Rethymno
+V0353,Katerina Fragkaki,F,1981,Agios Nikolaos
+V0354,Dimitra Georgiou,F,1964,Rethymno
+V0355,Maria Fragkaki,F,1948,Rethymno
+V0356,Georgia Zervas,F,1941,Agios Nikolaos
+V0357,Maria Christodoulou,F,1966,Heraklion
+V0358,Ioannis Dimitriou,M,1939,Ierapetra
+V0359,Christos Christodoulou,M,1995,Rethymno
+V0360,Katerina Manolakis,F,1938,Agios Nikolaos
+V0361,Despina Vasileiou,F,1938,Ierapetra
+V0362,Vasiliki Sfakianakis,F,1937,Rethymno
+V0363,Georgios Stefanidis,M,1984,Rethymno
+V0364,Nikolaos Daskalaki,M,1930,Ierapetra
+V0365,Michail Tsakiris,M,2006,Agios Nikolaos
+V0366,Anna Samaras,F,1989,Heraklion
+V0367,Ioanna Vasileiou,F,1980,Chania
+V0368,Nikolaos Tsakiris,M,2000,Ierapetra
+V0369,Maria Georgiou,F,1992,Sitia
+V0370,hhristina Fragkaki,F,1986,Chania
+V0371,Eleni Stefanidis,F,1960,Heraklion
+V0372,Christos Zervas,M,1974,Agios Nikolaos
+V0373,Despina Kalogeraki,F,1991,Agios Nikolaos
+V0374,Eleni Petrakis,F,1959,Agios Nikolaos
+V0375,Vasiliki Christodoulou,F,1940,Heraklion
+V0376,Stavros Dimitriou,M,1998,Rethymno
+V0377,Andreas Vasileiou,M,1955,Sitia
+V0378,Angeliki Zervas,F,1948,
+V0379,Dimitrios Daskalaki,M,1972,Heraklion
+V0380,Nikolaos Georgiou,M,1963,Chania
+V0381,Dimitrios Nikolaou,M,1989,Rethymno
+V0382,Georgios Stefanidis,M,2002,Heraklion
+V0383,Despina Makris,F,1982,Heraklion
+V0384,Christina Dimitriou,F,2000,Agios Nikolaos
+V0385,Angeliki Christodoulou,F,2001,Chania
+V0386,Emmanouil Antoniou,M,1943,
+V0387,Christos Papadaki,M,1991,Agios Nikolaos
+V0388,Anna Sfakianakis,F,1995,Heraklion
+V0389,Anjeliki Christodoulou,F,1979,Rethymno
+V0390,Vasiliki Markakis,F,1982,Rethymno
+V0391,Nikolaos Vlachos,M,1965,Chania
+V0392,Emmanouil Nikolaou,M,1953,Ierapetra
+V0393,Sofia Makris,F,1948,Chania
+V0394,Dimitra Fragkaki,F,1930,Sitia
+V0395,Nikolaos Manilakis,M,1945,Chania
+V0396,Vasiliki Kalogeraki,F,1957,Rethymno
+V0397,Christina Petrakis,F,1964,Ierapetra
+V0398,Angeliki Vlachos,F,2000,Chania
+V0399,Konstantinos Manolakis,M,1973,Rethymno
+V0400,Emmanouil Stefanidis,M,1932,Agios Nikolaos
+V0401,Vasilios Georgiou,M,1991,Heraklion
+V0402,Eleni Dimitriou,F,1963,Agios Nikolaos
+V0403,Vasiliki Samaras,F,1949,Ierapetra
+V0404,Eleni Stefanidis,F,1983,Heraklion
+V0405,Vasilios Dimitriou,M,1957,Sitia
+V0406,Georgios Papadaki,M,1976,
+V0407,Emmanouil Samaras,M,1981,Sitia
+V0408,Sofia Manolhkis,F,1941,Sitia
+V0409,Maria Manolakis,F,1934,Sitia
+V0410,Dimitra Manolakis,F,1938,Agios Nikolaos
+V0411,Anna Vlachos,F,1992,Chania
+V0412,Christos Makris,M,1978,Ierapetra
+V0413,Nikolaos Zervas,M,1932,
+V0414,Christina Nikolaou,F,1981,Chania
+V0415,Panagiotis Papadaki,M,1988,Sitia
+V0416,Christina Christodoulou,F,1982,Heraklion
+V0417,Vasilios Samaras,M,1986,Chania
+V0418,Anna Zervas,F,1991,Heraklion
+V0419,Christos Christodoulou,M,1997,Rethymno
+V0420,Panagiotis Christodoulou,M,1990,
+V0421,Konstantinos Tsakiris,M,1973,
+V0422,Emmanouil Manolakis,M,1955,Sitia
+V0423,Ioanna Manolakis,F,1984,Agios Nikolaos
+V0424,Ioannis Stefanidis,M,1961,Sitia
+V0425,Maria Stefanidis,F,1965,Agios Nikolaos
+V0426,Konstantinos Christodoulou,M,1978,Agios Nikolaos
+V0427,Eleni Nikolaou,F,1997,Heraklion
+V0428,Maria Antoniou,F,1975,Chania
+V0429,Sofia Vlachos,F,1958,Ierapetra
+V0430,Stavros Daskalaki,M,1970,Chania
+V0431,Panagiotis Kalogeraki,M,1988,Ierapetra
+V0432,Michail Nikolaou,M,1982,Chania
+V0433,Michail Antoniou,M,1999,Chania
+V0434,Christos Vasileiou,M,1934,Sitia
+V0435,Michail Samaras,M,1970,Rethymno
+V0436,Christina Tsakiris,F,1944,Agios Nikolaos
+V0437,Katerina Tsakiris,F,1953,Agios Nikolaos
+V0438,Panagiotis Vasileiou,M,1949,Chania
+V0439,Sofia Makris,F,1971,Heraklion
+V0440,Ioannis Markakis,M,1993,Chania
+V0441,Anna Kalogeraki,F,1989,Sitia
+V0442,Emmanouil Georgiou,M,1937,Chania
+V0443,Vasiliki Vlachos,F,1931,Heraklion
+V0444,Nikolaos Makris,M,1970,Chania
+V0445,Ioanna Mpnolakis,F,1988,Ierapetra
+V0446,Nikolaos Papadaki,M,1951,Rethymno
+V0447,Ioanna Petrakis,F,2003,Sitia
+V0448,Maria Nikolaou,F,1938,Heraklion
+V0449,Despina Georgiou,F,1968,Heraklion
+V0450,Dimitrios Kalogeraki,M,1986,Chania
+V0451,Anna Nikolaou,F,1998,Rethymno
+V0452,Eleni Tsakiris,F,1992,Rethymno
+V0453,Angeliki Fragkaki,F,1976,Heraklion
+V0454,Georgia Georgiou,F,1961,Agios Nikolaos
+V0455,Vasiliki Samaras,F,1933,Heraklion
+V0456,Dimitra Dimitriou,F,1974,
+V0457,Emmanouil Petrakis,M,1950,Rethymno
+V0458,Sofia Sfakianakis,F,1955,
+V0459,Vasixiki Sfakianakis,F,1989,Heraklion
+V0460,Despina Samaras,F,1966,Ierapetra
+V0461,Despina Nikolaou,F,1995,
+V0462,Michail Vtsileiou,M,2002,Ierapetra
+V0463,Despina Fragkaki,F,1938,Chania
+V0464,Nikolaos Petrakis,M,1984,Sitia
+V0465,Emmanouil Markakis,M,1965,Agios Nikolaos
+V0466,Vasilios Dimitriou,M,1972,Sitia
+V0467,Vasiliki Nikolaou,F,2004,Chania
+V0468,Stavros Manolakis,M,1976,Ierapetra
+V0469,Sofia Papadaki,F,2007,Heraklion
+V0470,Ioanna Sfakianakis,F,1931,Agios Nikolaos
+V0471,Katerina Georgiou,F,1931,Sitia
+V0472,Dimitra Christodoulou,F,1987,Sitia
+V0473,Georgios Kalogeraki,M,1970,Chania
+V0474,Georgia Makris,F,1983,Heraklion
+V0475,Ioannis Fragkaki,M,1944,Heraklion
+V0476,Christos Tsakiris,M,1966,Heraklion
+V0477,Despina Vasileiou,F,1956,Chania
+V0478,Ioanna Kalogeraki,F,1998,Heraklion
+V0479,Vasiliki Georgiou,F,1968,Heraklion
+V0480,Ioannis Dimitriou,M,1967,Ierapetra
+V0481,Katerina Antoniou,F,1972,Sitia
+V0482,Dimitrios Fragkaki,M,1979,Sitia
+V0483,Despina Dimitriou,F,1958,Heraklion
+V0484,Michail Christodoulou,M,1939,Chania
+V0485,Stavros Dimitriou,M,1994,Chania
+V0486,Michail Papadaki,M,1952,Rethymno
+V0487,Anna Dimitriou,F,1967,Sitia
+V0488,Dimitrios Georgiou,M,1947,Rethymno
+V0489,Maria Manolakis,F,1931,Rethymno
+V0490,Georgia Vasileiou,F,1954,Heraklion
+V0491,Ioanna Nikolaou,F,2004,Agios Nikolaos
+V0492,Christos Stefanidis,M,1997,Ierapetra
+V0493,Michail Stefanidis,M,1984,Rethymno
+V0494,Emmanouil Antoniou,M,2003,Chania
+V0495,Dimitrios Daskalaki,M,1957,Agios Nikolaos
+V0496,Dimitra Christodoulou,F,1985,Rethymno
+V0497,Christina Dimitriou,F,1996,Rethymno
+V0498,Konstantinos Fragkaki,M,1930,Chania
+V0499,Panagiotis Samaras,M,1963,Rethymno
+V0500,Konstantinos Markakis,M,1961,Sitia
+V0501,Dimitra Petrakis,F,1956,Heraklion
+V0502,Katerina Nikolaou,F,1969,Chania
+V0503,Konstantinos Makris,M,1954,Rethymno
+V0504,Ioannis Tsakiris,M,1945,Sitia
+V0505,Dimitra Samaras,F,1989,
+V0506,Michail Petrakis,M,1983,Ierapetra
+V0507,Dimitrios Manolakis,M,1994,Agios Nikolaos
+V0508,Panagiotis Daskalaki,M,1969,Sitia
+V0509,Stavros Petrakis,M,1962,Sitia
+V0510,Christina Kalogeraki,F,2004,Rethymno
+V0511,Dimitra Vlachos,F,2007,Chania
+V0512,Despina Christodoulou,F,1941,Sitia
+V0513,Andreas Georgiou,M,1982,Agios Nikolaos
+V0514,Panagiotis Samaras,M,1935,Rethymno
+V0515,Christina Fragkaki,F,2000,Chania
+V0516,Emmanouil Vlachos,M,1940,
+V0517,Katerina Christodoulou,F,1965,Chania
+V0518,Dimitrios Manolakis,M,1958,Rethymno
+V0519,Nikolaos Stefanidis,M,1932,Rethymno
+V0520,Christos Christodoulou,M,1966,
+V0521,Ioannis Makris,M,1938,Heraklion
+V0522,Dimitra Sfakianakis,F,1931,Ierapetra
+V0523,Anna Vlachos,F,1946,Heraklion
+V0524,Panagiotis Vasileiou,M,1934,Ierapetra
+V0525,Sofia Antoniou,F,2006,Rethymno
+V0526,Vasiliki Stefanidis,F,1988,Rethymno
+V0527,Dimitra Vlachos,F,2006,Ierapetra
+V0528,Dimitrios Daskalaki,M,1948,Ierapetra
+V0529,Katerina Sfakianakis,F,1991,Sitia
+V0530,Vasiliki Antoniou,F,1996,Agios Nikolaos
+V0531,Emmanouil Vlachos,M,1956,Chania
+V0532,Ioanna Kalogeraki,F,1967,Chania
+V0533,Vasilios Stefanidis,M,2002,Sitia
+V0534,Despina Fragkaki,F,1978,Heraklion
+V0535,Nikolaos Vlachos,M,1961,Heraklion
+V0536,Dimitra Vlachos,F,1975,Ierapetra
+V0537,Christina Markakis,F,1957,Sitia
+V0538,Georgios Vlachos,M,1941,Sitia
+V0539,Georgia Georgiou,F,1980,Agios Nikolaos
+V0540,Emmanouil Samaras,M,1947,Heraklion
+V0541,Eleni Zervas,F,1971,Heraklion
+V0542,Konstantinos Makris,M,1990,Rethymno
+V0543,Katerina Nikolaou,F,1947,Sitia
+V0544,Michail Vlachzs,M,1975,Ierapetra
+V0545,Vasiliki Nikolaou,F,1995,Chania
+V0546,Vasiliki Nikolaou,F,1997,
+V0547,Georgia Georgiou,F,1938,Rethymno
+V0548,Konstantinos Manolakis,M,1956,Sitia
+V0549,Panagiotis Christodoulou,M,1984,Heraklion
+V0550,Vasilios Zervas,M,1934,Rethymno
+V0551,Ioanna Manolakis,F,1959,Agios Nikolaos
+V0552,Eleni Daskalaki,F,1999,Sitia
+V0553,Panagiotis Dimitriou,M,1955,Heraklion
+V0554,Christina Stefanidis,F,1983,Heraklion
+V0555,Ioannis Markakis,M,1990,Agios Nikolaos
+V0556,Georgios Manolakis,M,1953,Rethymno
+V0557,Dimitra Markakis,F,1983,Heraklion
+V0558,Katerina Makris,F,1950,Heraklion
+V0559,Georgios Makris,M,1978,Rethymno
+V0560,Christos Samaras,M,1986,Ierapetra
+V0561,Andreas Tsakiris,M,1941,Ierapetra
+V0562,Eleni Zervas,F,1971,Ierapetra
+V0563,Angeliki Antoniou,F,1971,Heraklion
+V0564,Sofia Christodoulou,F,1963,Ierapetra
+V0565,Christina Fzagkaki,F,1939,Heraklion
+V0566,Eleni Papadaki,F,1972,Sitia
+V0567,Emmanouil Petrakis,M,1954,Heraklion
+V0568,Christos Zervas,M,1947,Chania
+V0569,Angelcki Vasileiou,F,1948,Rethymno
+V0570,Christos Sfakianakis,M,1936,Rethymno
+V0571,Eleni Vlachos,F,1997,
+V0572,Maria Daskalaki,F,1960,Heraklion
+V0573,Ioannis Papadaki,M,1947,Ierapetra
+V0574,Georgia Tsakiris,F,1982,Chania
+V0575,Despina Makris,F,1970,Agios Nikolaos
+V0576,Anna Vlachos,F,1951,Heraklion
+V0577,Georgia Zervas,F,1991,Agios Nikolaos
+V0578,Christos Dimitriou,M,1945,Heraklion
+V0579,Sofya Vlachos,F,2002,Heraklion
+V0580,Georgia Antoniou,F,1987,Agios Nikolaos
+V0581,Ioanna Makris,F,1988,Sitia
+V0582,Katerina Manolakis,F,1972,Heraklion
+V0583,Dimitrios Tsakiris,M,1931,Rethymno
+V0584,Konstantinos Sfakianakis,M,2003,Ierapetra
+V0585,Georgia Kalogeraki,F,1995,Ierapetra
+V0586,Ioanna Papadaki,F,1965,Rethymno
+V0587,Vasiliki Christodoulou,F,1951,Agios Nikolaos
+V0588,Angelikt Antoniou,F,1994,Agios Nikolaos
+V0589,Christina Stefanidis,F,1959,Agios Nikolaos
+V0590,Georgios Sfakianakis,M,1943,Agios Nikolaos
+V0591,Panagiotis Papadaki,M,1940,Chania
+V0592,Ioannis Manolakis,M,1982,Agios Nikolaos
+V0593,Anna Dimitriou,F,1969,Rethymno
+V0594,Sofia Zervas,F,1973,
+V0595,Eleni Manolakis,F,1961,Rethymno
+V0596,Despina Nikolaou,F,1959,Chania
+V0597,Nikolaos Stefanidis,M,1953,
+V0598,Panagiotis Dimitriou,M,1956,Agios Nikolaos
+V0599,Angeliki Daskalaki,F,1972,Chania
+V0600,Dimitrios Tsakiris,M,2002,Sitia
+V0601,Dimitra Makris,F,1936,Ierapetra
+V0602,Nikolaos Manolakis,M,2006,
+V0603,Konstantinos Makris,M,1983,Sitia
+V0604,Anna Vlachos,F,1956,Sitia
+V0605,Anna Fragkaki,F,1935,Agios Nikolaos
+V0606,Andreas Vasileiou,M,2005,Agios Nikolaos
+V0607,Dimitrios Christodoulou,M,1968,Sitia
+V0608,Stavros Vlachos,M,1979,Sitia
+V0609,Vasiliki Stefanidis,F,1973,Heraklion
+V0610,Georgios Dimitriqu,M,1931,
+V0611,Sofia Zervas,F,1952,Agios Nikolaos
+V0612,Georgios Samaras,M,1939,Sitia
+V0613,Maria Daskalaki,F,1969,Heraklion
+V0614,Christos Vlachos,M,1948,Agios Nikolaos
+V0615,Konstantinos Nikolaou,M,1956,Agios Nikolaos
+V0616,Panagiotis Samaras,M,1963,Heraklion
+V0617,Angeliki Vlachos,F,1947,Agios Nikolaos
+V0618,Stavros Dimitriou,M,1964,Sitia
+V0619,Christos Manolakis,M,1950,Ierapetra
+V0620,Angeliki Sfakianakis,F,1989,Agios Nikolaos
+V0621,Konstantinos Kalogeraki,M,1960,Heraklion
+V0622,Georgios Nikolaou,M,1986,
+V0623,Andreas Christodoulou,M,1956,Chania
+V0624,Georgia Daskalaki,F,1962,Rethymno
+V0625,Sofia qntoniou,F,1971,Heraklion
+V0626,Katerina Samaras,F,1945,Chania
+V0627,Stavros Nikolaou,M,1945,Chania
+V0628,Ioanna Petrakis,F,2005,Ierapetra
+V0629,Georgia Fragkaki,F,1965,Agios Nikolaos
+V0630,Sofia Petrakis,F,2005,Ierapetra
+V0631,Vasilios Antoniou,M,1940,Heraklion
+V0632,Panagiotis Tsakiris,M,1969,Chania
+V0633,Dimitrios Papadaki,M,1950,
+V0634,Christos Papadaki,M,1945,Sitia
+V0635,Katerina Fragkaki,F,1993,Rethymno
+V0636,Panagiotis Christodoulou,M,1957,Sitia
+V0637,Georgia Daskalaki,F,2003,Ierapetra
+V0638,Emmanouil Makris,M,1999,Sitia
+V0639,Angeliki Daskalaki,F,1966,Rethymno
+V0640,Georgia Tsakiris,F,1946,Heraklion
+V0641,Ioanna Kalogeraki,F,1962,Chania
+V0642,Anna Dimitriou,F,1986,Agios Nikolaos
+V0643,Nikolaos Antoniou,M,1982,Rethymno
+V0644,Konstantinos Makris,M,1951,Chania
+V0645,Vasilios Antoniou,M,1984,Chania
+V0646,Panagiotis Petrakis,M,1937,Chania
+V0647,Anna Manolakis,F,1992,Ierapetra
+V0648,Angeliki Tsakiris,F,1982,Heraklion
+V0649,Ioannis Petrakis,M,1991,Heraklion
+V0650,Vasiliki Nikolaou,F,2001,Sitia
+V0651,Dimitra Papadaki,F,1947,Rethymno
+V0652,Despina Antoniou,F,1992,Agios Nikolaos
+V0653,Despina Antoniou,F,1934,Ierapetra
+V0654,Ioannis Makris,M,2003,Rethymno
+V0655,Georgios Christodoulou,M,1938,
+V0656,Ioanna Sfakianakis,F,1995,Agios Nikolaos
+V0657,Konstantinos Vlachos,M,1989,Agios Nikolaos
+V0658,Anna Sfakianakis,F,2002,Sitia
+V0659,Christos Tsakiris,M,1978,Sitia
+V0660,Emmanouil Samhras,M,1993,Ierapetra
+V0661,Christos Makris,M,1934,Rethymno

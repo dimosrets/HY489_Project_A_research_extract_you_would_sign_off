@@ -1,0 +1,811 @@
+{
+  "release_pairs": [
+    {
+      "a": "R-k5",
+      "b": "R-k5-l2",
+      "common_level": "age: analysis bands, sex: F/M, town: town group",
+      "a_passes_rule": false,
+      "b_passes_rule": true,
+      "cells_that_differ": 1,
+      "patients_in_differences": 11,
+      "disclosive_cells": 1,
+      "patients_disclosed": 11,
+      "detail": [
+        {
+          "class": "60-79 / F / large",
+          "in_R-k5": 11,
+          "in_R-k5-l2": 0,
+          "difference": 11,
+          "controlled_in_difference": 0,
+          "disclosive": "yes: all uncontrolled"
+        }
+      ]
+    },
+    {
+      "a": "R-k5",
+      "b": "R-k5-town",
+      "common_level": "age: 18-59 / 60+, sex: F/M, town: town group",
+      "a_passes_rule": false,
+      "b_passes_rule": false,
+      "cells_that_differ": 4,
+      "patients_in_differences": 16,
+      "disclosive_cells": 4,
+      "patients_disclosed": 16,
+      "detail": [
+        {
+          "class": "18-59 / F / small",
+          "in_R-k5": 32,
+          "in_R-k5-town": 29,
+          "difference": 3,
+          "controlled_in_difference": 1,
+          "disclosive": "yes: only 3 patients"
+        },
+        {
+          "class": "18-59 / M / large",
+          "in_R-k5": 13,
+          "in_R-k5-town": 10,
+          "difference": 3,
+          "controlled_in_difference": 2,
+          "disclosive": "yes: only 3 patients"
+        },
+        {
+          "class": "60+ / M / large",
+          "in_R-k5": 11,
+          "in_R-k5-town": 8,
+          "difference": 3,
+          "controlled_in_difference": 1,
+          "disclosive": "yes: only 3 patients"
+        },
+        {
+          "class": "60+ / M / small",
+          "in_R-k5": 23,
+          "in_R-k5-town": 16,
+          "difference": 7,
+          "controlled_in_difference": 0,
+          "disclosive": "yes: only 7 patients, all uncontrolled"
+        }
+      ]
+    },
+    {
+      "a": "R-k5",
+      "b": "R-k10",
+      "common_level": "age: 18-59 / 60+, sex: F/M, town: town group",
+      "a_passes_rule": false,
+      "b_passes_rule": true,
+      "cells_that_differ": 0,
+      "patients_in_differences": 0,
+      "disclosive_cells": 0,
+      "patients_disclosed": 0,
+      "detail": []
+    },
+    {
+      "a": "R-k5-l2",
+      "b": "R-k5-town",
+      "common_level": "age: 18-59 / 60+, sex: F/M, town: town group",
+      "a_passes_rule": true,
+      "b_passes_rule": false,
+      "cells_that_differ": 5,
+      "patients_in_differences": 27,
+      "disclosive_cells": 5,
+      "patients_disclosed": 27,
+      "detail": [
+        {
+          "class": "18-59 / F / small",
+          "in_R-k5-l2": 32,
+          "in_R-k5-town": 29,
+          "difference": 3,
+          "controlled_in_difference": 1,
+          "disclosive": "yes: only 3 patients"
+        },
+        {
+          "class": "18-59 / M / large",
+          "in_R-k5-l2": 13,
+          "in_R-k5-town": 10,
+          "difference": 3,
+          "controlled_in_difference": 2,
+          "disclosive": "yes: only 3 patients"
+        },
+        {
+          "class": "60+ / F / large",
+          "in_R-k5-l2": 7,
+          "in_R-k5-town": 18,
+          "difference": 11,
+          "controlled_in_difference": 0,
+          "disclosive": "yes: all uncontrolled"
+        },
+        {
+          "class": "60+ / M / large",
+          "in_R-k5-l2": 11,
+          "in_R-k5-town": 8,
+          "difference": 3,
+          "controlled_in_difference": 1,
+          "disclosive": "yes: only 3 patients"
+        },
+        {
+          "class": "60+ / M / small",
+          "in_R-k5-l2": 23,
+          "in_R-k5-town": 16,
+          "difference": 7,
+          "controlled_in_difference": 0,
+          "disclosive": "yes: only 7 patients, all uncontrolled"
+        }
+      ]
+    },
+    {
+      "a": "R-k5-l2",
+      "b": "R-k10",
+      "common_level": "age: 18-59 / 60+, sex: F/M, town: town group",
+      "a_passes_rule": true,
+      "b_passes_rule": true,
+      "cells_that_differ": 1,
+      "patients_in_differences": 11,
+      "disclosive_cells": 1,
+      "patients_disclosed": 11,
+      "detail": [
+        {
+          "class": "60+ / F / large",
+          "in_R-k5-l2": 7,
+          "in_R-k10": 18,
+          "difference": 11,
+          "controlled_in_difference": 0,
+          "disclosive": "yes: all uncontrolled"
+        }
+      ]
+    },
+    {
+      "a": "R-k5-town",
+      "b": "R-k10",
+      "common_level": "age: 18-59 / 60+, sex: F/M, town: town group",
+      "a_passes_rule": false,
+      "b_passes_rule": true,
+      "cells_that_differ": 4,
+      "patients_in_differences": 16,
+      "disclosive_cells": 4,
+      "patients_disclosed": 16,
+      "detail": [
+        {
+          "class": "18-59 / F / small",
+          "in_R-k5-town": 29,
+          "in_R-k10": 32,
+          "difference": 3,
+          "controlled_in_difference": 1,
+          "disclosive": "yes: only 3 patients"
+        },
+        {
+          "class": "18-59 / M / large",
+          "in_R-k5-town": 10,
+          "in_R-k10": 13,
+          "difference": 3,
+          "controlled_in_difference": 2,
+          "disclosive": "yes: only 3 patients"
+        },
+        {
+          "class": "60+ / M / large",
+          "in_R-k5-town": 8,
+          "in_R-k10": 11,
+          "difference": 3,
+          "controlled_in_difference": 1,
+          "disclosive": "yes: only 3 patients"
+        },
+        {
+          "class": "60+ / M / small",
+          "in_R-k5-town": 16,
+          "in_R-k10": 23,
+          "difference": 7,
+          "controlled_in_difference": 0,
+          "disclosive": "yes: only 7 patients, all uncontrolled"
+        }
+      ]
+    }
+  ],
+  "sensitivity": [
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "table_1_all_ages": "24 (8 controlled)",
+      "table_2_under_90": "23 (7 controlled)",
+      "difference": 1,
+      "controlled_in_difference": 1,
+      "both_pass": true,
+      "leak": true
+    },
+    {
+      "town": "Heraklion",
+      "sex": "M",
+      "table_1_all_ages": "6 (3 controlled) ✘ suppressed",
+      "table_2_under_90": "6 (3 controlled) ✘ suppressed",
+      "difference": 0,
+      "controlled_in_difference": 0,
+      "both_pass": false,
+      "leak": false
+    },
+    {
+      "town": "Chania",
+      "sex": "F",
+      "table_1_all_ages": "19 (5 controlled)",
+      "table_2_under_90": "18 (5 controlled)",
+      "difference": 1,
+      "controlled_in_difference": 0,
+      "both_pass": true,
+      "leak": true
+    },
+    {
+      "town": "Chania",
+      "sex": "M",
+      "table_1_all_ages": "18 (10 controlled)",
+      "table_2_under_90": "17 (10 controlled)",
+      "difference": 1,
+      "controlled_in_difference": 0,
+      "both_pass": true,
+      "leak": true
+    },
+    {
+      "town": "Rethymno",
+      "sex": "F",
+      "table_1_all_ages": "10 (2 controlled)",
+      "table_2_under_90": "10 (2 controlled)",
+      "difference": 0,
+      "controlled_in_difference": 0,
+      "both_pass": true,
+      "leak": false
+    },
+    {
+      "town": "Rethymno",
+      "sex": "M",
+      "table_1_all_ages": "15 (5 controlled)",
+      "table_2_under_90": "15 (5 controlled)",
+      "difference": 0,
+      "controlled_in_difference": 0,
+      "both_pass": true,
+      "leak": false
+    },
+    {
+      "town": "Agios Nikolaos",
+      "sex": "F",
+      "table_1_all_ages": "19 (6 controlled)",
+      "table_2_under_90": "17 (6 controlled)",
+      "difference": 2,
+      "controlled_in_difference": 0,
+      "both_pass": true,
+      "leak": true
+    },
+    {
+      "town": "Agios Nikolaos",
+      "sex": "M",
+      "table_1_all_ages": "11 (2 controlled)",
+      "table_2_under_90": "11 (2 controlled)",
+      "difference": 0,
+      "controlled_in_difference": 0,
+      "both_pass": true,
+      "leak": false
+    },
+    {
+      "town": "Sitia",
+      "sex": "F",
+      "table_1_all_ages": "17 (6 controlled)",
+      "table_2_under_90": "17 (6 controlled)",
+      "difference": 0,
+      "controlled_in_difference": 0,
+      "both_pass": true,
+      "leak": false
+    },
+    {
+      "town": "Sitia",
+      "sex": "M",
+      "table_1_all_ages": "13 (7 controlled)",
+      "table_2_under_90": "12 (6 controlled)",
+      "difference": 1,
+      "controlled_in_difference": 1,
+      "both_pass": true,
+      "leak": true
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "F",
+      "table_1_all_ages": "17 (6 controlled)",
+      "table_2_under_90": "13 (5 controlled)",
+      "difference": 4,
+      "controlled_in_difference": 1,
+      "both_pass": true,
+      "leak": true
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "M",
+      "table_1_all_ages": "19 (6 controlled)",
+      "table_2_under_90": "16 (5 controlled)",
+      "difference": 3,
+      "controlled_in_difference": 1,
+      "both_pass": true,
+      "leak": true
+    }
+  ],
+  "cutoff_search": [
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 24,
+      "n_ge_c": 24,
+      "n_ge_c1": 23,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 26,
+      "n_ge_c": 23,
+      "n_ge_c1": 22,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 35,
+      "n_ge_c": 22,
+      "n_ge_c1": 20,
+      "difference": 2,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 37,
+      "n_ge_c": 20,
+      "n_ge_c1": 19,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 39,
+      "n_ge_c": 19,
+      "n_ge_c1": 18,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 42,
+      "n_ge_c": 18,
+      "n_ge_c1": 17,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 43,
+      "n_ge_c": 17,
+      "n_ge_c1": 15,
+      "difference": 2,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 44,
+      "n_ge_c": 15,
+      "n_ge_c1": 14,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 46,
+      "n_ge_c": 14,
+      "n_ge_c1": 13,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 48,
+      "n_ge_c": 13,
+      "n_ge_c1": 12,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Heraklion",
+      "sex": "F",
+      "cut": 56,
+      "n_ge_c": 12,
+      "n_ge_c1": 10,
+      "difference": 2,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Chania",
+      "sex": "F",
+      "cut": 22,
+      "n_ge_c": 19,
+      "n_ge_c1": 17,
+      "difference": 2,
+      "controlled_in_difference": 2
+    },
+    {
+      "town": "Chania",
+      "sex": "F",
+      "cut": 25,
+      "n_ge_c": 17,
+      "n_ge_c1": 16,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Chania",
+      "sex": "M",
+      "cut": 19,
+      "n_ge_c": 18,
+      "n_ge_c1": 17,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Chania",
+      "sex": "M",
+      "cut": 21,
+      "n_ge_c": 17,
+      "n_ge_c1": 16,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Chania",
+      "sex": "M",
+      "cut": 24,
+      "n_ge_c": 16,
+      "n_ge_c1": 15,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Chania",
+      "sex": "M",
+      "cut": 26,
+      "n_ge_c": 15,
+      "n_ge_c1": 14,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Chania",
+      "sex": "M",
+      "cut": 27,
+      "n_ge_c": 14,
+      "n_ge_c1": 13,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Chania",
+      "sex": "M",
+      "cut": 30,
+      "n_ge_c": 13,
+      "n_ge_c1": 12,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Chania",
+      "sex": "M",
+      "cut": 40,
+      "n_ge_c": 12,
+      "n_ge_c1": 11,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Chania",
+      "sex": "M",
+      "cut": 41,
+      "n_ge_c": 11,
+      "n_ge_c1": 10,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Rethymno",
+      "sex": "M",
+      "cut": 19,
+      "n_ge_c": 15,
+      "n_ge_c1": 14,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Rethymno",
+      "sex": "M",
+      "cut": 20,
+      "n_ge_c": 14,
+      "n_ge_c1": 13,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Rethymno",
+      "sex": "M",
+      "cut": 21,
+      "n_ge_c": 13,
+      "n_ge_c1": 12,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Rethymno",
+      "sex": "M",
+      "cut": 28,
+      "n_ge_c": 12,
+      "n_ge_c1": 11,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Rethymno",
+      "sex": "M",
+      "cut": 30,
+      "n_ge_c": 11,
+      "n_ge_c1": 10,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Agios Nikolaos",
+      "sex": "F",
+      "cut": 20,
+      "n_ge_c": 19,
+      "n_ge_c1": 18,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Agios Nikolaos",
+      "sex": "F",
+      "cut": 27,
+      "n_ge_c": 18,
+      "n_ge_c1": 17,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Agios Nikolaos",
+      "sex": "F",
+      "cut": 34,
+      "n_ge_c": 17,
+      "n_ge_c1": 15,
+      "difference": 2,
+      "controlled_in_difference": 2
+    },
+    {
+      "town": "Agios Nikolaos",
+      "sex": "F",
+      "cut": 36,
+      "n_ge_c": 15,
+      "n_ge_c1": 14,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Agios Nikolaos",
+      "sex": "F",
+      "cut": 38,
+      "n_ge_c": 14,
+      "n_ge_c1": 13,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Agios Nikolaos",
+      "sex": "F",
+      "cut": 41,
+      "n_ge_c": 13,
+      "n_ge_c1": 12,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Sitia",
+      "sex": "F",
+      "cut": 24,
+      "n_ge_c": 17,
+      "n_ge_c1": 16,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Sitia",
+      "sex": "F",
+      "cut": 35,
+      "n_ge_c": 16,
+      "n_ge_c1": 15,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Sitia",
+      "sex": "F",
+      "cut": 36,
+      "n_ge_c": 15,
+      "n_ge_c1": 13,
+      "difference": 2,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Sitia",
+      "sex": "F",
+      "cut": 38,
+      "n_ge_c": 13,
+      "n_ge_c1": 12,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Sitia",
+      "sex": "F",
+      "cut": 46,
+      "n_ge_c": 12,
+      "n_ge_c1": 11,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Sitia",
+      "sex": "F",
+      "cut": 47,
+      "n_ge_c": 11,
+      "n_ge_c1": 10,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Sitia",
+      "sex": "M",
+      "cut": 23,
+      "n_ge_c": 13,
+      "n_ge_c1": 12,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Sitia",
+      "sex": "M",
+      "cut": 25,
+      "n_ge_c": 12,
+      "n_ge_c1": 11,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Sitia",
+      "sex": "M",
+      "cut": 31,
+      "n_ge_c": 11,
+      "n_ge_c1": 10,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "F",
+      "cut": 19,
+      "n_ge_c": 17,
+      "n_ge_c1": 16,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "F",
+      "cut": 21,
+      "n_ge_c": 16,
+      "n_ge_c1": 15,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "F",
+      "cut": 24,
+      "n_ge_c": 15,
+      "n_ge_c1": 14,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "F",
+      "cut": 28,
+      "n_ge_c": 14,
+      "n_ge_c1": 12,
+      "difference": 2,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "F",
+      "cut": 30,
+      "n_ge_c": 12,
+      "n_ge_c1": 11,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "F",
+      "cut": 35,
+      "n_ge_c": 11,
+      "n_ge_c1": 10,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "M",
+      "cut": 20,
+      "n_ge_c": 19,
+      "n_ge_c1": 18,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "M",
+      "cut": 21,
+      "n_ge_c": 18,
+      "n_ge_c1": 17,
+      "difference": 1,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "M",
+      "cut": 33,
+      "n_ge_c": 17,
+      "n_ge_c1": 15,
+      "difference": 2,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "M",
+      "cut": 37,
+      "n_ge_c": 15,
+      "n_ge_c1": 13,
+      "difference": 2,
+      "controlled_in_difference": 1
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "M",
+      "cut": 47,
+      "n_ge_c": 13,
+      "n_ge_c1": 12,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "M",
+      "cut": 54,
+      "n_ge_c": 12,
+      "n_ge_c1": 11,
+      "difference": 1,
+      "controlled_in_difference": 0
+    },
+    {
+      "town": "Ierapetra",
+      "sex": "M",
+      "cut": 55,
+      "n_ge_c": 11,
+      "n_ge_c1": 10,
+      "difference": 1,
+      "controlled_in_difference": 1
+    }
+  ]
+}

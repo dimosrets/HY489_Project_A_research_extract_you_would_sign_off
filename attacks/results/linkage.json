@@ -1,0 +1,113 @@
+[
+  {
+    "version": "extract (no protection)",
+    "rows": 188,
+    "register": 661,
+    "targets": 129,
+    "matched": 402,
+    "named_correct": 54,
+    "named_wrong": 160,
+    "expected_correct": 79.5,
+    "in_group_le5": 115,
+    "examples": [
+      {
+        "name": "Vasilios Samaras",
+        "birth_year": "1990",
+        "town": "Sitia",
+        "controlled": 0
+      },
+      {
+        "name": "Stavros Vlachos",
+        "birth_year": "1971",
+        "town": "Chania",
+        "controlled": 1
+      },
+      {
+        "name": "Emmanouil Vlachos",
+        "birth_year": "2007",
+        "town": "Heraklion",
+        "controlled": 1
+      },
+      {
+        "name": "Despina Petrakis",
+        "birth_year": "1990",
+        "town": "Ierapetra",
+        "controlled": 0
+      },
+      {
+        "name": "Christos Markakis",
+        "birth_year": "1932",
+        "town": "Sitia",
+        "controlled": 1
+      }
+    ],
+    "membership_max": 1.0,
+    "membership_mean": 0.207,
+    "members_ge50": 14,
+    "expected_correct_pct": 61.6
+  },
+  {
+    "version": "R-k5",
+    "rows": 188,
+    "register": 661,
+    "targets": 129,
+    "matched": 661,
+    "named_correct": 0,
+    "named_wrong": 0,
+    "expected_correct": 9.7,
+    "in_group_le5": 3,
+    "examples": [],
+    "membership_max": 0.269,
+    "membership_mean": 0.182,
+    "members_ge50": 0,
+    "expected_correct_pct": 7.5
+  },
+  {
+    "version": "R-k5-l2",
+    "rows": 177,
+    "register": 661,
+    "targets": 119,
+    "matched": 641,
+    "named_correct": 0,
+    "named_wrong": 0,
+    "expected_correct": 9.0,
+    "in_group_le5": 3,
+    "examples": [],
+    "membership_max": 0.25,
+    "membership_mean": 0.177,
+    "members_ge50": 0,
+    "expected_correct_pct": 7.6
+  },
+  {
+    "version": "R-k5-town",
+    "rows": 172,
+    "register": 661,
+    "targets": 117,
+    "matched": 543,
+    "named_correct": 0,
+    "named_wrong": 0,
+    "expected_correct": 11.3,
+    "in_group_le5": 0,
+    "examples": [],
+    "membership_max": 0.312,
+    "membership_mean": 0.217,
+    "members_ge50": 0,
+    "expected_correct_pct": 9.7
+  },
+  {
+    "version": "R-k10",
+    "rows": 188,
+    "register": 661,
+    "targets": 129,
+    "matched": 661,
+    "named_correct": 0,
+    "named_wrong": 0,
+    "expected_correct": 5.2,
+    "in_group_le5": 0,
+    "examples": [],
+    "membership_max": 0.269,
+    "membership_mean": 0.194,
+    "members_ge50": 0,
+    "expected_correct_pct": 4.0
+  }
+]
