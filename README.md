@@ -41,8 +41,13 @@
 | `analysis/utility.py` | Πίνακας utility: πόσο μετακινεί κάθε release την απάντηση (WP1) | ✅ |
 | `requirements.txt` | Οι βιβλιοθήκες Python που χρειάζονται | ✅ |
 | `release/` | Οι υποψήφιες εκδόσεις και το log μετασχηματισμών κάθε μίας (WP2) | ✅ |
-| `attacks/` | Εξωτερικό μητρώο, επιθέσεις, output rule και cumulative release register (WP3) | ⏳ |
-| `outputs/` | Όλοι οι πίνακες και τα γραφήματα του report | ⏳ |
+| `attacks/` | Εξωτερικό μητρώο, επιθέσεις, output rule και cumulative release register (WP3) | ✅ |
+| `outputs/` | Όλοι οι πίνακες του report: WP1 (`extract_*`, `yardstick_*`, `request_score`, `utility_table`), WP2 (`wp2_*`), WP3 (`wp3_*`) | ✅ |
+| `run_all.py` | Τρέχει όλο το project με τη σωστή σειρά (WP1 → WP2 → WP3) | ✅ |
+| `R1_governance.md` | R1: οι έξι παράγραφοι governance (πρόχειρο, θα μπει στο REPORT) | 🟡 |
+| `R2_ehds.md` | R2: περιγραφή κατά EHDS Άρθρο 77, label κατά Άρθρο 78, permit κατά Άρθρο 53 | ⏳ |
+| `R3_mdr_ai_act.md`, `regulatory/r3_classify.py` | R3: MDR Rule 11, AI Act Άρθρο 6, EHDS Άρθρο 53(1)(f), Annex IV (πρόχειρο). Η κατάταξη τρέχει με τα decision trees του Week 12 | 🟡 |
+| `R4_policy.md` | R4: αξιολόγηση μιας πραγματικής πολιτικής πρόσβασης (πρόχειρο) | 🟡 |
 | `REPORT.md` | Η τελική αναφορά, με την απόφαση και το πακέτο R1–R4 | ⏳ |
 | `CONTRIBUTIONS.md` | Ποιος έκανε τι και ποια εργαλεία χρησιμοποιήθηκαν, μαζί με AI assistants. Υπογράφεται από όλους | ⏳ |
 | `slides.pdf` | Οι διαφάνειες της παρουσίασης | ⏳ |
@@ -64,27 +69,61 @@ HY489/
 
 **2. Βιβλιοθήκες.** Python 3.10 ή νεότερη και `pip install -r requirements.txt`.
 
-**3. WP1, από τη ρίζα του repo:**
+**3. Όλα μαζί (προτείνεται):**
 
+```
+python run_all.py
+```
+
+Τρέχει όλα τα βήματα παρακάτω με τη σειρά, σε περίπου 2 δευτερόλεπτα. Δουλεύει και με το κουμπί Run του VS Code. Σταματά στο πρώτο βήμα που αποτυγχάνει.
+
+**4. Ή βήμα-βήμα, από τη ρίζα του repo:**
+
+*WP1 · Αίτημα και yardstick*
 ```
 python analysis/build_extract.py     # → outputs/extract_minimised.csv, extract_custodian.csv, extract_flow.csv
-python analysis/yardstick.py         # → outputs/yardstick_extract_minimised.md / .json
 python request/score_request.py      # → outputs/request_score.md
-python analysis/utility.py release/<αρχεία>.csv   # → outputs/utility_table.md / .csv
+python analysis/yardstick.py         # → outputs/yardstick_extract_minimised.md / .json
 ```
 
-**4. WP2:**
-
+*WP2 · Υποψήφιες εκδόσεις* (λεπτομέρειες στο `release/README.md`)
 ```
 python release/build_releases.py     # → release/R-*.csv, release/logs/, release/custodian/, outputs/wp2_*.md
-python analysis/utility.py release/R-k5.csv release/R-k10.csv release/R-k5-l2.csv release/R-k5-town.csv
+python analysis/utility.py           # → outputs/utility_table.md / .csv (χωρίς ορίσματα παίρνει όλα τα release/R-*.csv)
 ```
 
-Λεπτομέρειες στο `release/README.md`.
+*WP3 · Επιθέσεις, output rule, register* (λεπτομέρειες στο `attacks/README.md`)
+```
+python attacks/run_wp3.py            # όλα τα παρακάτω με τη σειρά
+python attacks/external_register.py  # → attacks/data/, outputs/wp3_register_summary.md
+python attacks/linkage.py            # → outputs/wp3_linkage.md / .csv
+python attacks/homogeneity.py        # → outputs/wp3_homogeneity.md / .csv
+python attacks/differencing.py       # → outputs/wp3_differencing.md
+python attacks/output_rule.py        # → outputs/wp3_output_rule.md
+python attacks/release_register.py   # → attacks/register/, outputs/wp3_release_register.md
+python attacks/risk_table.py         # → outputs/wp3_risk_utility.md / .csv
+```
 
-**Όλα μαζί:** `python run_all.py` τρέχει όλα τα παραπάνω με τη σειρά, χωρίς ορίσματα (δουλεύει και με το κουμπί Run του VS Code). Το `analysis/utility.py` χωρίς ορίσματα παίρνει μόνο του όλα τα `release/R-*.csv`.
+*R3 · Κατάταξη MDR / AI Act*
+```
+python regulatory/r3_classify.py     # → outputs/r3_classification.md
+```
 
-*Τα βήματα για το WP3 θα προστεθούν.*
+## Απόφαση
+
+Προτείνουμε την έκδοση **R-k10** (ηλικία 18–59 / 60+, φύλο, ομάδα πόλεων), με τους όρους της `request.md` (Β2), και κάθε μεταγενέστερη έξοδο μέσω του output rule και του cumulative register. Αν οι ερευνητές χρειάζονται τις τέσσερις ηλικιακές ομάδες, η ανάλυση γίνεται σε TRE του νοσοκομείου και όχι με νέο release. Η αιτιολόγηση είναι στο `outputs/wp3_risk_utility.md`.
+
+## Σημείωση για τα αρχεία του custodian
+
+Το repo περιέχει και αρχεία που σε πραγματικό σενάριο **δεν θα έβγαιναν ποτέ από το νοσοκομείο**:
+- `outputs/extract_custodian.csv`
+- `release/custodian/`
+- `release/logs/`
+- `attacks/data/register_truth.csv`
+- `attacks/register/`
+- `attacks/results/`
+
+Είναι εδώ μόνο επειδή τα δεδομένα είναι συνθετικά και πρέπει να αναπαράγεται η βαθμολόγηση των επιθέσεων. Για τον ίδιο λόγο το κλειδί του ψευδωνύμου στο `common.py` είναι κλειδί ανάπτυξης.
 
 ## Προθεσμίες
 

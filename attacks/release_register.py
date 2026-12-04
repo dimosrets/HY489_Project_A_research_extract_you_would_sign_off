@@ -42,7 +42,6 @@ import itertools
 import json
 import os
 import sys
-from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import wp3common as W  # noqa: E402
@@ -56,6 +55,11 @@ REGISTER_JSON = os.path.join(W.HERE, "register", "release_register.json")
 # ----------------------------------------------------------------------
 # cells
 # ----------------------------------------------------------------------
+
+# The date written on every register entry. It is the date of the scenario, not
+# the day the script runs, so that running the script twice gives the same file.
+SCENARIO_DATE = "2026-12-02"
+
 class Cell:
     __slots__ = ("output", "label", "defn", "rids", "n", "controlled")
 
@@ -138,7 +142,7 @@ class Register:
 
     def submit(self, name, kind, description, recipient, cells, use_register=True):
         """Primary rule, then (optionally) the register. Returns the entry."""
-        entry = {"id": "OUT-%02d" % (len(self.entries) + 1), "date": str(date.today()), "name": name,
+        entry = {"id": "OUT-%02d" % (len(self.entries) + 1), "date": SCENARIO_DATE, "name": name,
                  "recipient": recipient, "kind": kind, "description": description,
                  "primary_suppressed": [], "register_blocked": [], "findings": []}
         if kind == "table":
