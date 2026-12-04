@@ -13,6 +13,7 @@ Works with the Run button of VS Code too. Runs, in order:
   WP3  attacks/run_wp3.py            register, attacks, output rule, release
                                      register, risk and utility table
   R3   regulatory/r3_classify.py     MDR Rule 11 / AI Act Art. 6 with the Week 12 trees
+  R2   regulatory/r2_label.py        Art. 77 description and Art. 78 label, Week 11 catalogue
 
 Every step runs as its own Python process, exactly as if typed by hand, and
 the script stops at the first step that fails.
@@ -35,6 +36,7 @@ STEPS = [
     ("WP1", "analysis/utility.py"),
     ("WP3", "attacks/run_wp3.py"),
     ("R3", "regulatory/r3_classify.py"),
+    ("R2", "regulatory/r2_label.py"),
 ]
 
 
