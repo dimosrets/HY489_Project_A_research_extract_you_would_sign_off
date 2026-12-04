@@ -44,11 +44,11 @@
 | `attacks/` | Εξωτερικό μητρώο, επιθέσεις, output rule και cumulative release register (WP3) | ✅ |
 | `outputs/` | Όλοι οι πίνακες του report: WP1 (`extract_*`, `yardstick_*`, `request_score`, `utility_table`), WP2 (`wp2_*`), WP3 (`wp3_*`) | ✅ |
 | `run_all.py` | Τρέχει όλο το project με τη σωστή σειρά (WP1 → WP2 → WP3) | ✅ |
-| `R1_governance.md` | R1: οι έξι παράγραφοι governance (πρόχειρο, θα μπει στο REPORT) | 🟡 |
-| `R2_ehds.md`, `regulatory/r2_label.py` | R2: περιγραφή κατά EHDS Άρθρο 77, label κατά Άρθρο 78 πριν και μετά την προστασία, permit κατά Άρθρο 53 (πρόχειρο). Οι αριθμοί βγαίνουν με το `catalogue.py` του Week 11 | 🟡 |
-| `R3_mdr_ai_act.md`, `regulatory/r3_classify.py` | R3: MDR Rule 11, AI Act Άρθρο 6, EHDS Άρθρο 53(1)(f), Annex IV (πρόχειρο). Η κατάταξη τρέχει με τα decision trees του Week 12 | 🟡 |
-| `R4_policy.md` | R4: αξιολόγηση μιας πραγματικής πολιτικής πρόσβασης (πρόχειρο) | 🟡 |
-| `REPORT.md` | Η τελική αναφορά, με την απόφαση και το πακέτο R1–R4 | ⏳ |
+| `R1_governance.md` | R1: οι έξι παράγραφοι governance (WP3) | ✅ |
+| `R2_ehds.md`, `regulatory/r2_label.py` | R2: περιγραφή κατά EHDS Άρθρο 77, label κατά Άρθρο 78 πριν και μετά την προστασία, permit κατά Άρθρο 53 (WP2). Οι αριθμοί βγαίνουν με το `catalogue.py` του Week 11 | ✅ |
+| `R3_mdr_ai_act.md`, `regulatory/r3_classify.py` | R3: MDR Rule 11, AI Act Άρθρο 6, EHDS Άρθρο 53(1)(f), Annex IV (WP1). Η κατάταξη τρέχει με τα decision trees του Week 12 | ✅ |
+| `R4_policy.md` | R4: αξιολόγηση μιας πραγματικής πολιτικής πρόσβασης, των Scientific Use Files της ΕΛΣΤΑΤ (κοινό) | ✅ |
+| `REPORT.md` | Η τελική αναφορά: σχεδιασμός, υλοποίηση, αποτελέσματα και όρια, απόφαση, πακέτο R1–R4 | ✅ |
 | `CONTRIBUTIONS.md` | Ποιος έκανε τι και ποια εργαλεία χρησιμοποιήθηκαν, μαζί με AI assistants. Υπογράφεται από όλους | ⏳ |
 | `slides.pdf` | Οι διαφάνειες της παρουσίασης | ⏳ |
 
